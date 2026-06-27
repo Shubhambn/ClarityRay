@@ -54,7 +54,7 @@ export interface SystemLog {
 }
 
 const LOCAL_STORAGE_MODEL_KEY = 'clarityray_selected_model'
-const DEFAULT_MODEL_SLUG = 'densenet121-nih14'
+const DEFAULT_MODEL_SLUG = 'densenet121-chest'
 
 function toModelInfo(spec: ClaritySpec): ModelInfo {
   return {

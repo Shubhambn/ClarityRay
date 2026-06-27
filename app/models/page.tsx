@@ -15,13 +15,12 @@ const MODALITY_OPTIONS = ['all', 'xray', 'ct', 'mri', 'ultrasound', 'pathology',
 const TASK_OPTIONS = ['all', 'binary', 'multilabel', 'multiclass', 'regression'] as const;
 const VALIDATION_OPTIONS = ['all', 'validated', 'unvalidated'] as const;
 
-/** Slugs that exist on disk and always load regardless of backend state. */
+/** Slugs that exist in Supabase/HuggingFace and load on the deployed platform. */
 const STATIC_SLUGS = new Set([
   'densenet121-chest',
   'densenet121-cxr-suspicious',
   'densenet121-cxr-suspicious-binary',
   'densenet121-nih',
-  'densenet121-nih14',
   'densenet121-lung-cancer-nih14',
   'brain-ctscan-cancer',
   'resnet50-cxr-suspicious',

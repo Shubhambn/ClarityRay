@@ -1,16 +1,11 @@
 {
-  "current_model": "densenet121-nih14",
+  "current_model": "densenet121-chest",
   "version": "2.0.0",
   "models": {
     "densenet121-nih": {
       "version": "1.0.0",
       "url": "/models/densenet121-nih/model.onnx",
       "spec_url": "/models/densenet121-nih/clarity.json"
-    },
-    "densenet121-nih14": {
-      "version": "1.0.0",
-      "url": "/models/densenet121-nih14/model.onnx",
-      "spec_url": "/models/densenet121-nih14/clarity.json"
     },
     "densenet121-chest": {
       "version": "1.0.0",
