@@ -761,10 +761,12 @@ function parseExplainabilitySpec(value: unknown, path: string): ClarityExplainab
     invalid(path, typeof value, "object");
   }
 
-  checkNoExtraKeys(value, ["enabled", "method", "isModelBased", "isGradCAM", "disclaimer", "grid_size"], path);
+  // Intentionally no checkNoExtraKeys here: the explainability block is an
+  // evolving feature area and unknown fields should be ignored, not rejected.
+  // Required fields are validated explicitly below.
 
   const enabled = parseBoolean(requireField(value, "enabled", `${path}.enabled`), `${path}.enabled`);
-  
+
   const methodValue = requireField(value, "method", `${path}.method`);
   if (methodValue !== "occlusion_sensitivity") {
     invalid(`${path}.method`, `${String(methodValue)}`, '"occlusion_sensitivity"');
